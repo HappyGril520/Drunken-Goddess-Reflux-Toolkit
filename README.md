@@ -18,7 +18,7 @@
 
 支持 Windows 10/11 x64。已核对 Steam 正式版构建 **27229662**。完整解压 RAR 后运行 `Setup.exe`。包内有中、日、英三语 STEP 1 安装教程及 `Uninstall.exe`。如果系统缺少 WebView2 Evergreen Runtime 或 Visual C++ v14 x64 运行库，请按教程安装所需组件。
 
-[打开 v3.4.2 发布页](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/tag/v3.4.2) · [下载 Drunken-Goddess-Reflux-Toolkit-v3.4.2.rar](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/download/v3.4.2/Drunken-Goddess-Reflux-Toolkit-v3.4.2.rar)
+[打开 v3.4.3 发布页](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/tag/v3.4.3) · [下载 Drunken-Goddess-Reflux-Toolkit-v3.4.3.rar](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/download/v3.4.3/Drunken-Goddess-Reflux-Toolkit-v3.4.3.rar)
 
 ## English
 
@@ -36,4 +36,4 @@ Drunken Goddess Reflux Toolkit is a third-party Windows overlay for the full Ste
 
 Requires Windows 10/11 x64. Checked with Steam release build **27229662**. Extract the whole RAR and run `Setup.exe`. The archive includes STEP 1 installation guides in Simplified Chinese, Japanese, and English, plus `Uninstall.exe`. If WebView2 Evergreen Runtime or the Visual C++ v14 x64 runtime is missing, follow the guide to install it.
 
-[Open the v3.4.2 release](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/tag/v3.4.2) · [Download Drunken-Goddess-Reflux-Toolkit-v3.4.2.rar](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/download/v3.4.2/Drunken-Goddess-Reflux-Toolkit-v3.4.2.rar)
+[Open the v3.4.3 release](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/tag/v3.4.3) · [Download Drunken-Goddess-Reflux-Toolkit-v3.4.3.rar](https://github.com/HappyGril520/Drunken-Goddess-Reflux-Toolkit/releases/download/v3.4.3/Drunken-Goddess-Reflux-Toolkit-v3.4.3.rar)
