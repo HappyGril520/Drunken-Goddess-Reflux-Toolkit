@@ -1,4 +1,4 @@
-# Reflux Overlay v3.4
+# Reflux Overlay v3.4.1
 
 [简体中文](#简体中文) · [English](#english)
 
@@ -8,7 +8,7 @@ Reflux Overlay 是《酒鬼女神的酒诡》Steam 正式版的第三方 Windows
 
 ### 已有功能
 
-- **醉酒值** · 在局内调整玩家和梵·醺儿的当前醉酒值，输入范围为 **0–999**，允许超过游戏的醉酒阈值。可调整玩家醉酒上限（**1–99**），并查看梵·醺儿的上限。
+- **醉酒值** · 在局内调整玩家和梵·醺儿的当前醉酒值，输入范围为 **0–999**，允许超过游戏的醉酒阈值。可调整玩家醉酒上限（**1–99**），并查看梵·醺儿的上限。玩家设定的上限持续整轮。
 - **金币预设** · 对局内外均可输入 **0–999** 的目标余额。下一次余额实际增加或减少后，预设生效一次，也可以提前取消。
 - **酒杯度数** · 开启后，在杯子附近显示基础度数。把鼠标移到杯子或圆标附近可查看酒名。
 - **剩余生命** · 对支持的存档，可在「更多」里预设剩余生命。正常退出游戏后写入，并备份原存档。
@@ -18,7 +18,7 @@ Reflux Overlay 是《酒鬼女神的酒诡》Steam 正式版的第三方 Windows
 
 支持 Windows 10/11 x64。已核对 Steam 正式版构建 **27229662**。完整解压 RAR 后运行 `Setup.exe`。包内有中、日、英三语 STEP 1 安装教程及 `Uninstall.exe`。如果系统缺少 WebView2 Evergreen Runtime 或 Visual C++ v14 x64 运行库，请按教程安装所需组件。
 
-[打开 v3.4 发布页](https://github.com/HappyGril520/RefluxOverlay/releases/tag/v3.4) · [下载 RefluxOverlay-v3.4.rar](https://github.com/HappyGril520/RefluxOverlay/releases/download/v3.4/RefluxOverlay-v3.4.rar)
+[打开 v3.4.1 发布页](https://github.com/HappyGril520/RefluxOverlay/releases/tag/v3.4.1) · [下载 RefluxOverlay-v3.4.1.rar](https://github.com/HappyGril520/RefluxOverlay/releases/download/v3.4.1/RefluxOverlay-v3.4.1.rar)
 
 ## English
 
@@ -26,7 +26,7 @@ Reflux Overlay is a third-party Windows overlay for the full Steam release of Dr
 
 ### Features
 
-- **Intoxication** · Set the player's and bartender's current intoxication in a round from **0–999**, including values above the game's intoxication threshold. Adjust the player's threshold (**1–99**) and view the bartender's threshold.
+- **Intoxication** · Set the player's and bartender's current intoxication in a round from **0–999**, including values above the game's intoxication threshold. Adjust the player's threshold (**1–99**) and view the bartender's threshold. The custom player threshold lasts for the entire round.
 - **Coin presets** · Set a target balance from **0–999** in or out of a round. The preset applies once after the next actual increase or decrease in the balance. You can cancel it before it applies.
 - **Cup strength** · Show the base strength next to each cup and hover near a cup or its marker to see the drink name.
 - **Remaining lives** · Queue a change under **More** for supported saves. The overlay backs up the original save and applies the change after the game exits normally.
@@ -36,4 +36,4 @@ Reflux Overlay is a third-party Windows overlay for the full Steam release of Dr
 
 Requires Windows 10/11 x64. Checked with Steam release build **27229662**. Extract the whole RAR and run `Setup.exe`. The archive includes STEP 1 installation guides in Simplified Chinese, Japanese, and English, plus `Uninstall.exe`. If WebView2 Evergreen Runtime or the Visual C++ v14 x64 runtime is missing, follow the guide to install it.
 
-[Open the v3.4 release](https://github.com/HappyGril520/RefluxOverlay/releases/tag/v3.4) · [Download RefluxOverlay-v3.4.rar](https://github.com/HappyGril520/RefluxOverlay/releases/download/v3.4/RefluxOverlay-v3.4.rar)
+[Open the v3.4.1 release](https://github.com/HappyGril520/RefluxOverlay/releases/tag/v3.4.1) · [Download RefluxOverlay-v3.4.1.rar](https://github.com/HappyGril520/RefluxOverlay/releases/download/v3.4.1/RefluxOverlay-v3.4.1.rar)
